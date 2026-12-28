@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 314｜Childhood Memory Seal: keeps the photo and leaves one small memory mark of its subject, like a tiny illustration or keepsake stamp from an old picture book — soft rounded outlines, flat naive colour shapes and symbolic forms, optionally joined by a very few circles, stars, plants or lines that hint at a micro-story but never become a scene. Coloured pencil, chalky gouache, wax-pastel grain and screenprint texture with paper grain and slight print error; a limited muted palette of mist blue, grey green, warm ivory, cream, soft pink and low-saturation red with one brighter focus on the symbol; extreme whitespace and tiny notes like a collector's label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-314 or asks for a vintage picture-book memory mark, chalky naive emblem or nostalgic keepsake symbol from a photo.",
-  "short_description": "记忆童印：把照片主体收成旧童书里一枚低饱和、粉笔颗粒的小小记忆印记",
+  "short_description": "毛边淡彩块·粉蜡笔平涂·手工皂包纸：把照片主体收成旧童书里一枚低饱和、粉笔颗粒的小小记忆印记",
   "zh-CN": {
-    "name": "记忆童印",
+    "name": "毛边淡彩块·粉蜡笔平涂·手工皂包纸",
+    "old_name": "记忆童印",
+    "open": "出门拍了一堆大风景，真想留住的就那一小块。它把照片收成一团毛边粉彩，印在粗纹纸中间。",
+    "points": [
+      {
+        "title": "石头蹭得出一手粉",
+        "text": "古剧场那张，晒着太阳的石阶本是浅灰褐的，阴影里发黑。成品把石阶换成灰褐和米灰粉质色块，透着纸纹。老石头成了刚干的粉笔印，像一摸就会蹭一手粉。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "密纹里空出一条弯路",
+        "text": "斜排的蜡笔短笔触，把葡萄园山坡涂得密密实实。山坡当中偏偏空出一条弯路，露着浅色纸底。两旁涂得够满，这条浅路才显眼，顺着它就能找到山顶老屋。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "别写「扁平图标」，那会画出锋利的商业标志。改成用粉蜡笔或彩铅平涂，留出毛边和纸纹。再配低饱和色调，硬邦邦的图标味就褪掉了。",
+    "trick_prompt": "主体提炼为居中小型平涂图形，四周粗纹纸大留白；用彩铅与粉蜡笔干擦出颗粒和毛边，取低饱和配色，下方配细小手工感文字。",
+    "when": "视野开阔的户外照片：海边的椰树、山坡老屋、河岸林子，或俯拍球场。",
     "tagline": "保留原照片，把主体收成旧童书里留下来的一枚记忆小印。",
     "look": "照片保持原样，设计部分只留一个小小的核心符号：轮廓柔和，平涂色块带一点稚拙，形状偏象征，不讲究真实比例。旁边可以有极少的圆点、星星、植物或短线，凑成一个微型小故事，但不会长成场景。用色铅笔、粉质水粉和蜡笔，表面有粉笔般的颗粒和轻微印刷误差。颜色安静、低饱和，雾蓝、灰绿、象牙白、奶油色、柔粉和暗红，符号上留一处较亮的地方让它浮出来。四周大片空白；文字只是几个碎片，像收藏标签上的小注。",
     "traits": ["旧童书", "记忆标记", "粉笔颗粒", "小尺度", "极端留白"],
