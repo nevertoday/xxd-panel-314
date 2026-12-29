@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 314｜Childhood Memory Seal
+# XXD Panel 314｜Soft-Edged Pastel · Crayon Flat Fill · Handmade Soap Wrap
 
 **Keeps your photo and leaves the subject as one small memory mark from an old picture book.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+You come home with photos of sweeping landscapes, but the bit you really want to keep is only a small patch. This style gathers it into a soft-edged pastel shape, printed in the middle of textured paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Stone that rubs off like chalk"><br><strong>Stone that rubs off like chalk</strong><br>In the ancient theatre image, the sunlit stone steps are pale grey-brown, while the shaded ones turn dark. The finished image recasts them as powdery grey-brown and warm grey shapes, with the paper grain showing through. The old stones look like fresh chalk marks, as if one touch would leave powder on your hand.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A curving lane through dense marks"><br><strong>A curving lane through dense marks</strong><br>Short, slanting crayon strokes pack the vineyard hillside tightly. Yet a winding lane cuts through the middle, showing the pale paper beneath. The full colour on either side makes the light lane stand out, and it leads your eye to the old house on the hilltop.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Skip “flat icon”; it tends to produce a sharp-edged commercial logo. Ask for flat fills in crayon or coloured pencil, with rough edges and paper grain. Pair that with muted colours and the hard, logo-like feel fades.
+
+Copy this line:
+
+> A small, centred flat-fill shape of the subject, with generous blank space on textured paper all around; use coloured pencil and pastel crayons with dry, grainy strokes and rough edges, in a muted palette, with tiny handmade-looking lettering below.
+
+**When to use it:** Open-air photos with a wide view: coconut palms by the sea, an old house on a hillside, trees along a river, or a ball field seen from above.
+
+**Formerly:** Childhood Memory Seal<br>**Keywords:** Old picture book · Memory mark · Chalky grain · Small scale · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 314 prompt.
 
-- **What it looks like:** The photo stays as it is. The design keeps one small core symbol: soft outlines, flat colour shapes with a touch of naivety, symbolic forms and no concern for true proportion. A very few dots, stars, plants or short lines may join it to hint at a tiny story, but never grow into a scene. It is made with coloured pencil, chalky gouache and wax pastel, with a chalk-like grain and slight print errors. Colours are quiet and muted, such as mist blue, grey green, ivory, cream, soft pink and dusky red, with one brighter spot on the symbol so it lifts off the page. Wide empty space surrounds it; text is only a few fragments, like notes on a collector's label.
-- **Keywords:** Old picture book · Memory mark · Chalky grain · Small scale · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

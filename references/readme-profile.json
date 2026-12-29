@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 314｜Childhood Memory Seal: keeps the photo and leaves one small memory mark of its subject, like a tiny illustration or keepsake stamp from an old picture book — soft rounded outlines, flat naive colour shapes and symbolic forms, optionally joined by a very few circles, stars, plants or lines that hint at a micro-story but never become a scene. Coloured pencil, chalky gouache, wax-pastel grain and screenprint texture with paper grain and slight print error; a limited muted palette of mist blue, grey green, warm ivory, cream, soft pink and low-saturation red with one brighter focus on the symbol; extreme whitespace and tiny notes like a collector's label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-314 or asks for a vintage picture-book memory mark, chalky naive emblem or nostalgic keepsake symbol from a photo.",
+  "skill_description": "XXD Panel 314｜Soft-Edged Pastel · Crayon Flat Fill · Handmade Soap Wrap: keeps the photo and leaves one small memory mark of its subject, like a tiny illustration or keepsake stamp from an old picture book — soft rounded outlines, flat naive colour shapes and symbolic forms, optionally joined by a very few circles, stars, plants or lines that hint at a micro-story but never become a scene. Coloured pencil, chalky gouache, wax-pastel grain and screenprint texture with paper grain and slight print error; a limited muted palette of mist blue, grey green, warm ivory, cream, soft pink and low-saturation red with one brighter focus on the symbol; extreme whitespace and tiny notes like a collector's label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-314 or asks for a vintage picture-book memory mark, chalky naive emblem or nostalgic keepsake symbol from a photo.",
   "short_description": "毛边淡彩块·粉蜡笔平涂·手工皂包纸：把照片主体收成旧童书里一枚低饱和、粉笔颗粒的小小记忆印记",
   "zh-CN": {
     "name": "毛边淡彩块·粉蜡笔平涂·手工皂包纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Childhood Memory Seal",
+    "name": "Soft-Edged Pastel · Crayon Flat Fill · Handmade Soap Wrap",
+    "old_name": "Childhood Memory Seal",
+    "open": "You come home with photos of sweeping landscapes, but the bit you really want to keep is only a small patch. This style gathers it into a soft-edged pastel shape, printed in the middle of textured paper.",
+    "points": [
+      {
+        "title": "Stone that rubs off like chalk",
+        "text": "In the ancient theatre image, the sunlit stone steps are pale grey-brown, while the shaded ones turn dark. The finished image recasts them as powdery grey-brown and warm grey shapes, with the paper grain showing through. The old stones look like fresh chalk marks, as if one touch would leave powder on your hand.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "A curving lane through dense marks",
+        "text": "Short, slanting crayon strokes pack the vineyard hillside tightly. Yet a winding lane cuts through the middle, showing the pale paper beneath. The full colour on either side makes the light lane stand out, and it leads your eye to the old house on the hilltop.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "Skip “flat icon”; it tends to produce a sharp-edged commercial logo. Ask for flat fills in crayon or coloured pencil, with rough edges and paper grain. Pair that with muted colours and the hard, logo-like feel fades.",
+    "trick_prompt": "A small, centred flat-fill shape of the subject, with generous blank space on textured paper all around; use coloured pencil and pastel crayons with dry, grainy strokes and rough edges, in a muted palette, with tiny handmade-looking lettering below.",
+    "when": "Open-air photos with a wide view: coconut palms by the sea, an old house on a hillside, trees along a river, or a ball field seen from above.",
     "tagline": "Keeps your photo and leaves the subject as one small memory mark from an old picture book.",
     "look": "The photo stays as it is. The design keeps one small core symbol: soft outlines, flat colour shapes with a touch of naivety, symbolic forms and no concern for true proportion. A very few dots, stars, plants or short lines may join it to hint at a tiny story, but never grow into a scene. It is made with coloured pencil, chalky gouache and wax pastel, with a chalk-like grain and slight print errors. Colours are quiet and muted, such as mist blue, grey green, ivory, cream, soft pink and dusky red, with one brighter spot on the symbol so it lifts off the page. Wide empty space surrounds it; text is only a few fragments, like notes on a collector's label.",
     "traits": ["Old picture book", "Memory mark", "Chalky grain", "Small scale", "Extreme whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "幼い記憶の印",
-    "tagline": "写真はそのままに、主役を古い絵本に残された小さな記憶の印にします。",
+    "name": "かすれた淡彩・クレヨンのベタ塗り・手作り石けんの包み紙",
+    "old_name": "幼い記憶の印",
+    "open": "出かけて大きな景色をたくさん撮っても、残しておきたいのはほんの一角だったりします。写真を毛羽立ったパステルの色面にまとめ、ざらりとした紙の真ん中に刷っています。",
+    "points": [
+      {
+        "title": "石に触れると粉がつきそう",
+        "text": "古代劇場の絵では、日に当たった石段はもともと薄い灰褐色で、影の中は黒く見えます。仕上がりでは石段を灰褐色と生成り色がかった灰色の粉っぽい色面に置き換え、紙の目も残しています。古い石が乾いたチョークの跡のようで、触れたら手に粉がつきそうです。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "細かな模様を抜ける曲がり道",
+        "text": "斜めに並ぶクレヨンの短い筆触で、ぶどう畑の斜面を隙間なく塗っています。斜面の真ん中には、明るい紙の地が見える曲がり道が1本空いています。両側がしっかり塗られているからこそ道が目立ち、その先に山頂の古い家が見つかります。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "「フラットなアイコン」と書くと、輪郭の鋭い商業ロゴのようになりがちです。クレヨンや色鉛筆でベタ塗りし、毛羽立ちと紙の目を残す、と書き換えます。そこに彩度を抑えた色調を合わせると、硬いアイコンらしさが薄れます。",
+    "trick_prompt": "主役を中央の小さなベタ塗りの図形にまとめ、周囲にはざらついた紙の大きな余白を取る。色鉛筆またはクレヨンのかすれ塗りで粒子感と毛羽立ちを出し、彩度を抑えた配色にする。下に小さく手作り感のある文字を添える。",
+    "when": "視界の開けた屋外の写真に向いています。海辺のヤシの木、山の斜面にある古い家、川岸の林、または俯瞰で撮った球場の写真などです。",
+    "tagline": "写真はそのまま残し、主役を古い絵本に残された小さな記憶の印にします。",
     "look": "写真はそのまま残し、デザイン側は小さな核となるシンボルをひとつだけ残します。輪郭は柔らかく、平塗りの色面には少し素朴さがあり、形は象徴的で、実際の比率にはこだわりません。ごく少しの点、星、植物、短い線を添えて小さな物語をほのめかすことはあっても、場面にはしません。色鉛筆、粉っぽいガッシュ、クレヨンで描き、チョークのような粒子とわずかな印刷のずれがあります。色は静かで彩度が低く、霧のような青、灰緑、アイボリー、クリーム、淡いピンク、くすんだ赤などで、シンボルの一か所だけを明るくして紙から浮かせます。周りは大きな余白で、文字はコレクションのラベルの小さな注記のような断片だけです。",
-    "traits": ["古い絵本", "記憶の印", "チョークの粒子", "小さなスケール", "極端な余白"],
+    "traits": ["古い絵本", "記憶の印", "チョークの粒子感", "小さなサイズ", "極端に広い余白"],
     "good": [
       "子ども時代やある思い出を呼び起こすもの：古い木、祖母の家の戸口、バイオリン、古びた人形",
       "夜や自然の気配がある場面：月の下の家、草の上の子犬、窓辺の鉢植え",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "어린 날의 기억 도장",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 옛 그림책에 남은 작은 기억의 도장으로 만듭니다.",
+    "name": "보슬보슬한 색면 · 오일 파스텔 평면 채색 · 비누 포장지",
+    "old_name": "어린 날의 기억 도장",
+    "open": "밖에 나가 탁 트인 풍경을 잔뜩 찍어도, 오래 간직하고 싶은 건 그중 작은 한 부분이에요. 사진 속 풍경을 가장자리가 보슬보슬한 파스텔 색면으로 간추려 결이 도드라진 종이 한가운데에 담았어요.",
+    "points": [
+      {
+        "title": "돌을 스치면 가루가 묻을 듯",
+        "text": "고대 극장 원본 사진에서는 햇볕을 받은 돌계단이 원래 옅은 회갈색이고, 그늘진 곳은 검게 보여요. 완성된 그림은 계단을 회갈색과 미색의 가루 같은 색면으로 바꾸고 종이 결을 살렸어요. 오래된 돌이 막 마른 분필 자국처럼 보여서, 한번 쓸면 손에 가루가 묻을 것 같아요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "촘촘한 결 사이로 비워 둔 굽은 길",
+        "text": "비스듬히 배열한 크레용의 짧은 터치가 포도밭 언덕을 빽빽하게 채워요. 그런데 언덕 한가운데에는 굽은 길 하나를 비워 두고, 옅은 종이 바탕을 드러냈어요. 양옆을 충분히 채워 둬서 길이 눈에 띄고, 그 길을 따라 시선을 옮기면 언덕 꼭대기의 오래된 집에 닿아요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "'평면 아이콘'이라고 쓰면 윤곽이 날카로운 상업용 로고처럼 그려져요. 대신 오일 파스텔이나 색연필로 평면 채색을 하고, 드라이 터치로 가장자리는 보슬보슬하게, 종이 결은 남겨 달라고 해요. 채도를 낮추면 딱딱한 아이콘 느낌이 사라져요.",
+    "trick_prompt": "주인공을 중앙의 작은 평면 채색 도형으로 정리하고, 주변에는 결이 거친 종이의 넓은 여백을 둠; 색연필 드라이 터치와 오일 파스텔 드라이 터치로 입자감과 보슬보슬한 가장자리를 표현하고, 채도를 낮춘 색을 사용하며, 아래에 작고 손으로 쓴 듯한 글자를 배치",
+    "when": "시야가 탁 트인 야외 사진에 잘 어울려요. 바닷가 야자수, 산비탈의 오래된 집, 강가 숲, 또는 위에서 찍은 경기장 같은 장면이에요.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 오래된 그림책에 남은 작은 기억의 표식 하나로 간추려요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 작은 핵심 심벌 하나만 남깁니다. 윤곽은 부드럽고, 평면 색면에는 약간의 소박함이 있으며, 형태는 상징적이고 실제 비율에는 얽매이지 않습니다. 점, 별, 식물, 짧은 선을 아주 조금 곁들여 작은 이야기를 암시할 수는 있지만 장면으로 커지지는 않습니다. 색연필, 분필 같은 과슈, 크레용으로 그려 분필 같은 입자와 살짝 어긋난 인쇄가 보입니다. 색은 조용하고 채도가 낮아 안개 낀 파랑, 회녹색, 아이보리, 크림, 연분홍, 탁한 빨강을 쓰고, 심벌의 한 곳만 밝게 두어 종이 위로 떠오르게 합니다. 둘레는 넓게 비우고, 글자는 수집품 라벨의 작은 메모 같은 조각 몇 개뿐입니다.",
-    "traits": ["옛 그림책", "기억의 표식", "분필 입자", "작은 크기", "극단적 여백"],
+    "traits": ["오래된 그림책", "기억의 표식", "분필 가루 질감", "작은 크기", "극단적인 여백"],
     "good": [
       "어린 시절이나 특정한 추억을 떠올리게 하는 것: 오래된 나무, 할머니 댁 대문, 바이올린, 낡은 인형",
       "밤이나 자연의 기운이 있는 장면: 달 아래 집, 풀밭 위 강아지, 창가의 화분",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "ختم ذكريات الطفولة",
-    "tagline": "يحتفظ بصورتك ويترك عنصرها علامة ذكرى صغيرة كأنها من كتاب مصوّر قديم.",
+    "name": "كتل باستيل خشنة الحواف · تلوين شمعي مسطح · غلاف صابون يدوي",
+    "old_name": "ختم ذكريات الطفولة",
+    "open": "قد تعود من النزهة بصور كثيرة لمناظر واسعة، لكن ما يستحق الاحتفاظ به حقاً ليس سوى جزء صغير. تختزل هذه الطريقة الصورة في كتلة من ألوان الباستيل خشنة الحواف، مطبوعة وسط ورق ذي ملمس خشن.",
+    "points": [
+      {
+        "title": "الحجر يترك مسحوقاً على اليد",
+        "text": "في صورة المسرح القديم، تبدو مدرّجات الحجر التي تضربها الشمس بلون بني رمادي فاتح، بينما تسودّ في الظل. في الرسم، تتحول الدرجات إلى كتل مسحوقية بلون بني رمادي ورمادي مائل إلى البيج، ويظهر نسيج الورق من خلالها. تبدو الحجارة القديمة كأنها أثر طباشير جافّ، يكاد يترك مسحوقاً على اليد عند لمسه.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "ممر متعرج وسط خطوط كثيفة",
+        "text": "تملأ خطوط قصيرة مائلة مرسومة بالألوان الشمعية سطح تلّ الكرم. ومع ذلك، يبقى ممر متعرج خالياً في وسط المنحدر، كاشفاً لون الورق الفاتح. لأن جانبي الممر ممتلئان بالتلوين، يبرز هذا الشريط الفاتح، ويمتد النظر على طوله حتى البيت القديم أعلى التل.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "لا تكتب «أيقونة مسطحة»، فقد ينتج عنها شعار تجاري حاد الحواف. استخدم بدلاً من ذلك تلويناً مسطحاً بألوان الباستيل الشمعية أو بأقلام التلوين الخشبية، مع إبقاء الحواف خشنة وملمس الورق ظاهراً. ثم أضف ألواناً منخفضة التشبع، فتخفّ صرامة مظهر الأيقونة.",
+    "trick_prompt": "حوّل العنصر الرئيسي إلى شكل صغير مسطح في الوسط، تحيط به مساحة واسعة من الورق ذي الملمس الخشن؛ استخدم أقلام التلوين الخشبية وألوان الباستيل الشمعية في تلوين مسطح وفرك جاف لإظهار الحبيبات والحواف الخشنة، واختر ألواناً منخفضة التشبع، وأضف أسفل الشكل كتابة صغيرة بطابع يدوي.",
+    "when": "صور خارجية ذات أفق مفتوح: نخيل على الشاطئ، أو بيت قديم على سفح، أو أشجار على ضفة نهر، أو ملعب مصوّر من الأعلى.",
+    "tagline": "يُبقي على الصورة الأصلية، ويختزل العنصر الرئيسي إلى علامة ذكرى صغيرة من كتاب أطفال قديم.",
     "look": "تبقى الصورة كما هي، ولا يحتفظ التصميم إلا برمز جوهري صغير واحد: خطوط خارجية ناعمة، ومساحات لونية مسطحة فيها شيء من السذاجة، وأشكال رمزية لا تهتم بالنِّسب الحقيقية. قد ترافقه نقاط أو نجوم أو نباتات أو خطوط قصيرة قليلة جداً توحي بحكاية صغيرة، لكنها لا تصير مشهداً. يُنفَّذ بالأقلام الملوّنة والغواش الطباشيري وأقلام الشمع، مع حبيبات تشبه الطباشير وأخطاء طباعة طفيفة. الألوان هادئة خافتة، مثل الأزرق الضبابي والأخضر الرمادي والعاجي والكريمي والوردي الناعم والأحمر الباهت، مع موضع أفتح على الرمز يرفعه عن الصفحة. يحيط به فراغ واسع، والنص مجرد شذرات كملاحظات على بطاقة مقتنيات.",
-    "traits": ["كتاب مصوّر قديم", "علامة ذكرى", "حبيبات طباشيرية", "حجم صغير", "فراغ شديد"],
+    "traits": ["كتاب أطفال قديم", "علامة ذكرى", "حبيبات الطباشير", "مقياس صغير", "مساحة بيضاء شاسعة"],
     "good": [
       "أشياء تعيد الطفولة أو ذكرى بعينها: شجرة قديمة، باب بيت الجدة، كمان، دمية بالية",
       "مشاهد فيها لمسة من الليل أو الطبيعة: بيت تحت القمر، جرو على العشب، أصيص على حافة النافذة",
